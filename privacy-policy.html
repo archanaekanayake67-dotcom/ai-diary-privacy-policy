@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — AI Diary</title>
+<style>
+  :root {
+    --bg-deep: #14101f;
+    --bg-mid: #1e1730;
+    --accent: #8b6ce8;
+    --accent-soft: #c4b1f5;
+    --text-main: #f2eefb;
+    --text-muted: #b6acd1;
+    --glass-border: rgba(196, 177, 245, 0.18);
+    --glass-fill: rgba(255, 255, 255, 0.04);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at 20% 0%, #2a1e47 0%, var(--bg-deep) 55%),
+                var(--bg-deep);
+    color: var(--text-main);
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    line-height: 1.65;
+  }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  header {
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--glass-border);
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent-soft);
+    background: var(--glass-fill);
+    border: 1px solid var(--glass-border);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+    margin: 0 0 8px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(120deg, var(--text-main), var(--accent-soft));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .effective-date {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+
+  .intro {
+    color: var(--text-muted);
+    font-size: 1.02rem;
+    margin-top: 20px;
+  }
+
+  section {
+    background: var(--glass-fill);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 28px 30px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(6px);
+  }
+
+  section h2 {
+    font-size: 1.15rem;
+    margin: 0 0 14px;
+    color: var(--accent-soft);
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  section h2 .num {
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: 600;
+    opacity: 0.8;
+  }
+
+  section p {
+    margin: 0 0 12px;
+    color: var(--text-main);
+  }
+
+  section p:last-child { margin-bottom: 0; }
+
+  ul {
+    margin: 0 0 12px;
+    padding-left: 20px;
+    color: var(--text-main);
+  }
+
+  ul:last-child { margin-bottom: 0; }
+
+  li { margin-bottom: 6px; }
+
+  a {
+    color: var(--accent-soft);
+    text-decoration: none;
+    border-bottom: 1px solid var(--glass-border);
+  }
+  a:hover { border-bottom-color: var(--accent-soft); }
+
+  footer {
+    text-align: center;
+    margin-top: 48px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+
+  @media (max-width: 600px) {
+    .wrap { padding: 40px 18px 72px; }
+    h1 { font-size: 1.9rem; }
+    section { padding: 22px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="eyebrow">Legal</span>
+    <h1>Privacy Policy</h1>
+    <div class="effective-date">Effective Date: July 1, 2026</div>
+    <p class="intro">Welcome to <strong>AI Diary</strong>. Your privacy is important to us. This Privacy Policy explains how AI Diary collects, uses, and protects your information when you use the application.</p>
+  </header>
+
+  <section>
+    <h2><span class="num">01</span>Overview</h2>
+    <p>AI Diary is designed with privacy in mind. Your diary entries are stored locally on your device. We do not require you to create an account, and we do not maintain a database containing your personal diary entries.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>Information Stored on Your Device</h2>
+    <p>The following information is stored locally on your device:</p>
+    <ul>
+      <li>Diary entries</li>
+      <li>Journal history</li>
+      <li>Application settings</li>
+      <li>Reminder preferences</li>
+    </ul>
+    <p>This information remains on your device unless you choose to delete it.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>AI Processing</h2>
+    <p>AI Diary offers optional AI-powered features, including:</p>
+    <ul>
+      <li>Voice transcription</li>
+      <li>Journal organization and rewriting</li>
+      <li>Mood analysis</li>
+      <li>Task extraction</li>
+      <li>Follow-up questions</li>
+      <li>Personalized reminder generation</li>
+      <li>Personalized notification message generation</li>
+    </ul>
+    <p>When you choose to use these features, the information necessary to fulfill your request is securely transmitted to our backend service, which forwards it to the Google Gemini API.</p>
+    <p>Depending on the feature used, this information may include:</p>
+    <ul>
+      <li>Your current journal entry</li>
+      <li>Voice recordings submitted for transcription</li>
+      <li>A limited summary of recent journal entries to provide personalized responses and reminders</li>
+    </ul>
+    <p>We do not permanently store this content on our backend servers. It is transmitted only to process your request and return the AI-generated results.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span>Backend Service</h2>
+    <p>AI Diary uses a secure backend hosted on Vercel to protect our API credentials.</p>
+    <p>The backend acts only as a secure gateway between the application and the Google Gemini API. It is not intended to permanently store your diary entries or voice recordings.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span>Third-Party Services</h2>
+    <p>AI Diary uses the following third-party services:</p>
+    <ul>
+      <li>Google Gemini API for AI-powered text generation and speech processing</li>
+      <li>Vercel for secure backend hosting</li>
+    </ul>
+    <p>These services process data only as necessary to provide the requested functionality and are subject to their own privacy policies.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span>AI-Generated Notifications</h2>
+    <p>After processing a journal entry, Google Gemini generates personalized reminder and notification messages based on your current journal entry and limited context from your recent journal history.</p>
+    <p>These notification messages are stored on your device and are later displayed as local notifications according to your reminder schedule. Notification generation does not require additional processing at the time the notification is shown.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span>Data Sharing</h2>
+    <p>We do not sell, rent, or trade your personal information.</p>
+    <p>Your diary content is shared with Google Gemini only when you explicitly use AI-powered features. Outside of those requests, your diary entries remain stored locally on your device.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">08</span>Data Security</h2>
+    <p>We take reasonable measures to protect information transmitted between the application, our backend, and the Google Gemini API.</p>
+    <p>Because diary entries are stored locally, protecting access to your device with a passcode or biometric authentication is recommended.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">09</span>Your Choices</h2>
+    <ul>
+      <li>Create, edit, and delete diary entries at any time.</li>
+      <li>Choose whether to use AI-powered features.</li>
+      <li>Disable reminder notifications through your device settings.</li>
+      <li>Delete all locally stored data by uninstalling the application or using any in-app data deletion features, if available.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span>Children's Privacy</h2>
+    <p>AI Diary is not intended for children under the age of 13.</p>
+    <p>We do not knowingly collect personal information from children under 13.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">11</span>Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time.</p>
+    <p>Any updates will be reflected by changing the Effective Date at the top of this document.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">12</span>Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us.</p>
+    <p>Email: <a href="mailto:your-support-email@example.com">your-support-email@example.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 AI Diary. All rights reserved.
+  </footer>
+
+</div>
+</body>
+</html>
